@@ -25,3 +25,6 @@ data/*.log
 # OS
 Thumbs.db
 .DS_Store
+
+# grafo do graphify (regenerado pelo hook)
+graphify-out/
