@@ -29,3 +29,12 @@ Abra index.html em qualquer navegador moderno.
 A espiral logarítmica segue a equação r(θ) = A × e^(Bθ), onde B = ln(φ) / (π/2). A cada 90° o raio multiplica por φ ≈ 1.618.
 
 As 8 camadas representam estágios de expansão, com portais dourados marcando cada salto quântico de escala.
+
+## Publicação
+
+- Site: https://espiral.wagnerbarros.com
+- Código: https://github.com/wagnerrbarros/wb-espiral
+
+## Licença
+
+CC BY-SA 4.0 — Copyright (c) 2024-2026 Wagner Barros. Ver `LICENSE`.
