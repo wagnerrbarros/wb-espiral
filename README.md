@@ -8,21 +8,21 @@ Construído com Three.js. Explora a relação entre a sequência de Fibonacci, a
 
 `
 wb-espiral/
-├── index.html          # Visualização principal
-├── README.md           # Este arquivo
+├── index.html # Visualização principal
+├── README.md # Este arquivo
 ├── .gitignore
-├── docs/               # Documentação matemática/filosófica
-└── experimentos/       # Variações e parâmetros testados
+├── docs/ # Documentação matemática/filosófica
+└── experimentos/ # Variações e parâmetros testados
 `
 
 ## Como usar
 
 Abra index.html em qualquer navegador moderno.
 
-- 🖱️ **Arraste** para rotacionar
-- 🔍 **Scroll** para zoom
-- 🔄 **Clique direito** para pan
-- 🎛️ **Botões** no canto superior direito para toggle de camadas
+- **Arraste** para rotacionar
+- **Scroll** para zoom
+- **Clique direito** para pan
+- **Botões** no canto superior direito para toggle de camadas
 
 ## Conceito
 
